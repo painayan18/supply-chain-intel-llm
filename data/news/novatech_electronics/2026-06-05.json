@@ -1,0 +1,216 @@
+{
+  "client_name": "NovaTech Electronics",
+  "client_slug": "novatech_electronics",
+  "profile": {
+    "tier1_suppliers": [],
+    "raw_materials": [],
+    "logistics_nodes": [],
+    "own_facilities": []
+  },
+  "created_at": "2026-06-05T10:13:07.766306",
+  "runs": [
+    {
+      "timestamp": "2026-06-05T09:06:08.808633",
+      "overall_risk": "MEDIUM",
+      "articles_added": 1,
+      "breakdown": {
+        "Supplier: TSMC": 0,
+        "Supplier: Foxconn": 0,
+        "Material: rare earth materials": 0,
+        "Logistics: Shanghai Port": 1,
+        "Global Baseline": 0
+      }
+    },
+    {
+      "timestamp": "2026-06-05T09:11:35.510019",
+      "overall_risk": "MEDIUM",
+      "articles_added": 1,
+      "breakdown": {
+        "Supplier: Saudi Aramco": 0,
+        "Supplier: Qatar Energy": 0,
+        "Supplier: ADNOC": 0,
+        "Material: crude oil": 0,
+        "Material: LNG": 0,
+        "Material: petrochemicals": 0,
+        "Logistics: Jebel Ali Port": 1,
+        "Logistics: Strait of Hormuz": 0,
+        "Facility: Refinery Unit": 0,
+        "Facility: Storage Terminal": 0,
+        "Global Baseline": 0
+      }
+    },
+    {
+      "timestamp": "2026-06-05T09:11:48.239056",
+      "overall_risk": "MEDIUM",
+      "articles_added": 1,
+      "breakdown": {
+        "Supplier: Saudi Aramco": 0,
+        "Supplier: Qatar Energy": 0,
+        "Supplier: ADNOC": 0,
+        "Material: crude oil": 0,
+        "Material: LNG": 0,
+        "Material: petrochemicals": 0,
+        "Logistics: Jebel Ali Port": 1,
+        "Logistics: Strait of Hormuz": 0,
+        "Facility: Refinery Unit": 0,
+        "Facility: Storage Terminal": 0,
+        "Global Baseline": 0
+      }
+    },
+    {
+      "timestamp": "2026-06-05T09:16:25.666866",
+      "overall_risk": "MEDIUM",
+      "articles_added": 1,
+      "breakdown": {
+        "Supplier: TSMC": 0,
+        "Supplier: Foxconn": 0,
+        "Material: rare earth metals": 0,
+        "Material: silicon wafers": 0,
+        "Logistics: Shanghai Port": 1,
+        "Global Baseline": 0
+      }
+    },
+    {
+      "timestamp": "2026-06-05T09:39:03.179820",
+      "overall_risk": "CRITICAL",
+      "articles_added": 3,
+      "breakdown": {
+        "Supplier: TSMC": 0,
+        "Supplier: Foxconn": 0,
+        "Material: rare earth metals": 1,
+        "Material: silicon wafers": 0,
+        "Logistics: Shanghai Port": 1,
+        "Global Baseline": 1
+      }
+    },
+    {
+      "timestamp": "2026-06-05T09:58:08.097052",
+      "overall_risk": "CRITICAL",
+      "articles_added": 3,
+      "breakdown": {
+        "Supplier: TSMC": 0,
+        "Supplier: Foxconn": 0,
+        "Material: rare earth metals": 1,
+        "Material: silicon wafers": 0,
+        "Logistics: Shanghai Port": 1,
+        "Global Baseline": 1
+      }
+    },
+    {
+      "timestamp": "2026-06-05T10:04:47.119898",
+      "overall_risk": "HIGH",
+      "articles_added": 2,
+      "breakdown": {
+        "Supplier: TSMC": 0,
+        "Supplier: Foxconn": 0,
+        "Material: rare earth metals": 1,
+        "Material: silicon wafers": 0,
+        "Logistics: Shanghai Port": 0,
+        "Global Baseline": 1
+      }
+    },
+    {
+      "timestamp": "2026-06-05T10:05:24.181209",
+      "overall_risk": "CRITICAL",
+      "articles_added": 15,
+      "breakdown": {
+        "Supplier: TSMC": 1,
+        "Supplier: Foxconn": 0,
+        "Material: rare earth metals": 7,
+        "Material: silicon wafers": 5,
+        "Logistics: Shanghai Port": 7,
+        "Global Baseline": 7
+      }
+    },
+    {
+      "timestamp": "2026-06-05T10:08:48.765420",
+      "overall_risk": "CRITICAL",
+      "articles_added": 5,
+      "breakdown": {
+        "Supplier: TSMC": 0,
+        "Supplier: Foxconn": 0,
+        "Material: rare earth metals": 2,
+        "Material: silicon wafers": 2,
+        "Logistics: Shanghai Port": 0,
+        "Global Baseline": 1
+      }
+    },
+    {
+      "timestamp": "2026-06-05T10:13:07.766306",
+      "overall_risk": "CRITICAL",
+      "articles_added": 4,
+      "breakdown": {
+        "Global Baseline": 4
+      }
+    }
+  ],
+  "stats": {
+    "total_articles": 4,
+    "critical_alerts": 2,
+    "high_alerts": 0,
+    "medium_alerts": 0,
+    "low_alerts": 2,
+    "suppliers_count": 0,
+    "materials_count": 0,
+    "logistics_nodes_count": 0,
+    "facilities_count": 0,
+    "entities_scanned": 4,
+    "entities_skipped": 0,
+    "served_from": "cache",
+    "db_article_count": 33
+  },
+  "articles": [
+    {
+      "title": "Korea to triple oil imports, secure more LNG from Canada amid energy shock",
+      "description": "South Korea and Canada have agreed to deepen their partnership in energy and critical minerals as war in Iran and disruptions in the Strait of Hormuz reshape global supply chains. Under the agreement, Seoul plans to more than triple Canadian crude oil imports while securing additional LNG supplies through expanded investment in Canadian LNG project",
+      "source": "Hellenic Shipping News Worldwide",
+      "publishedAt": "2026-06-05T10:00:35",
+      "url": "https://www.hellenicshippingnews.com/korea-to-triple-oil-imports-secure-more-lng-from-canada-amid-energy-shock/",
+      "urlToImage": "",
+      "impact_level": "CRITICAL",
+      "_api": "RSS",
+      "_score": 5.0,
+      "_feed_group": "logistics",
+      "category": "Global Baseline"
+    },
+    {
+      "title": "Tata Steel shares fall 3% after fire breaks out at UK’s Port Talbot plant",
+      "description": "The shares of metals major Tata Steel dropped nearly 3% on Friday after a fire broke out at the company’s plant at Port Talbot in UK late on Wednesday, forcing the company to temporarily halt operations at part of the site.Large plumes of smoke were visible from the site and could be seen across the surrounding area, BBC reported, adding that emerg",
+      "source": "Economic Times",
+      "publishedAt": "2026-06-05T08:16:34",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-steel-shares-fall-3-after-fire-breaks-out-at-uks-port-talbot-plant/articleshow/131526036.cms",
+      "urlToImage": "",
+      "impact_level": "CRITICAL",
+      "_api": "RSS",
+      "_score": 3.0,
+      "_feed_group": "geopolitics",
+      "category": "Global Baseline"
+    },
+    {
+      "title": "Honda reports first loss since 1957 as it waters down EV strategy, but shares rise on 2026 forecasts",
+      "description": "The Japanese carmaker pursued an aggressive switch towards electric vehicles that it's now trying to walk back. Despite posting its first loss since 1957, its share price spiked on more buoyant predictions for 2026.",
+      "source": "Deutsche Welle: DW.com - Business",
+      "publishedAt": "2026-06-05T10:05:09.383343",
+      "url": "https://www.dw.com/en/honda-reports-first-loss-since-1957-as-it-waters-down-ev-strategy-but-shares-rise-on-2026-forecasts/a-77158590?maca=en-rss-en-bus-2091-rdf",
+      "urlToImage": "",
+      "impact_level": "LOW",
+      "_api": "RSS",
+      "_score": 2.0,
+      "_feed_group": "geopolitics",
+      "category": "Global Baseline"
+    },
+    {
+      "title": "Germany's crisis-hit chemical industry seeks revival",
+      "description": "Hit by high energy costs and regulation, Germany's chemical companies are scaling back production at home while expanding abroad. Can the trend be reversed?",
+      "source": "Deutsche Welle: DW.com - Business",
+      "publishedAt": "2026-06-05T09:22:39.260485",
+      "url": "https://www.dw.com/en/germany-s-crisis-hit-chemical-industry-seeks-revival/a-77166282?maca=en-rss-en-bus-2091-rdf",
+      "urlToImage": "",
+      "impact_level": "LOW",
+      "_api": "RSS",
+      "_score": 2.0,
+      "_feed_group": "geopolitics",
+      "category": "Global Baseline"
+    }
+  ]
+}

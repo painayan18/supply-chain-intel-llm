@@ -1,0 +1,195 @@
+{
+  "client_name": "Global Auto GmbH",
+  "client_slug": "global_auto_gmbh",
+  "profile": {
+    "tier1_suppliers": [
+      {
+        "name": "Nippon Steel",
+        "material": "steel",
+        "location": "Japan"
+      },
+      {
+        "name": "BASF",
+        "material": "chemicals",
+        "location": "Germany"
+      }
+    ],
+    "raw_materials": [
+      {
+        "commodity": "steel",
+        "region": "Japan"
+      },
+      {
+        "commodity": "lithium",
+        "region": "Chile"
+      }
+    ],
+    "logistics_nodes": [
+      {
+        "port": "Rotterdam",
+        "carrier": "Hapag-Lloyd",
+        "route": "Asia-Europe"
+      }
+    ],
+    "own_facilities": [
+      {
+        "name": "Assembly Plant",
+        "location": "Munich Germany"
+      }
+    ]
+  },
+  "created_at": "2026-06-05T10:20:15.272445",
+  "runs": [
+    {
+      "timestamp": "2026-06-05T09:21:45.079078",
+      "overall_risk": "MEDIUM",
+      "articles_added": 1,
+      "breakdown": {
+        "Supplier: Nippon Steel": 0,
+        "Supplier: BASF": 0,
+        "Material: steel": 0,
+        "Material: lithium": 0,
+        "Logistics: Rotterdam": 1,
+        "Facility: Assembly Plant": 0,
+        "Global Baseline": 0
+      }
+    },
+    {
+      "timestamp": "2026-06-05T09:40:52.861494",
+      "overall_risk": "CRITICAL",
+      "articles_added": 5,
+      "breakdown": {
+        "Supplier: Nippon Steel": 1,
+        "Supplier: BASF": 3,
+        "Material: steel": 0,
+        "Material: lithium": 0,
+        "Logistics: Rotterdam": 1,
+        "Facility: Assembly Plant": 0,
+        "Global Baseline": 0
+      }
+    },
+    {
+      "timestamp": "2026-06-05T10:15:30.743707",
+      "overall_risk": "CRITICAL",
+      "articles_added": 7,
+      "breakdown": {
+        "Supplier: Nippon Steel": 3,
+        "Supplier: BASF": 3,
+        "Material: steel": 0,
+        "Material: lithium": 0,
+        "Logistics: Rotterdam": 0,
+        "Facility: Assembly Plant": 0,
+        "Global Baseline": 1
+      }
+    },
+    {
+      "timestamp": "2026-06-05T10:20:15.272445",
+      "overall_risk": "CRITICAL",
+      "articles_added": 6,
+      "breakdown": {
+        "Supplier: Nippon Steel": 2,
+        "Supplier: BASF": 3,
+        "Material: steel": 0,
+        "Material: lithium": 0,
+        "Logistics: Rotterdam": 0,
+        "Facility: Assembly Plant": 0,
+        "Global Baseline": 1
+      }
+    }
+  ],
+  "stats": {
+    "total_articles": 6,
+    "critical_alerts": 3,
+    "high_alerts": 0,
+    "medium_alerts": 1,
+    "low_alerts": 2,
+    "suppliers_count": 2,
+    "materials_count": 2,
+    "logistics_nodes_count": 1,
+    "facilities_count": 1,
+    "entities_scanned": 6,
+    "entities_skipped": 0,
+    "served_from": "cache",
+    "db_article_count": 33
+  },
+  "articles": [
+    {
+      "title": "Korea to triple oil imports, secure more LNG from Canada amid energy shock",
+      "description": "South Korea and Canada have agreed to deepen their partnership in energy and critical minerals as war in Iran and disruptions in the Strait of Hormuz reshape global supply chains. Under the agreement, Seoul plans to more than triple Canadian crude oil imports while securing additional LNG supplies through expanded investment in Canadian LNG project",
+      "source": "Hellenic Shipping News Worldwide",
+      "publishedAt": "2026-06-05T10:00:35",
+      "url": "https://www.hellenicshippingnews.com/korea-to-triple-oil-imports-secure-more-lng-from-canada-amid-energy-shock/",
+      "urlToImage": "",
+      "impact_level": "CRITICAL",
+      "_api": "RSS",
+      "_score": 5.0,
+      "_feed_group": "logistics",
+      "category": "Global Baseline"
+    },
+    {
+      "title": "Germany eyes heat pumps as Iran war drives energy costs up",
+      "description": "The war in the Middle East is threatening fossil fuel supplies and causing energy prices to rise in Germany. Could that drive a surge in demand for heat pumps?",
+      "source": "Deutsche Welle: DW.com - Business",
+      "publishedAt": "2026-06-05T09:22:39.259485",
+      "url": "https://www.dw.com/en/germany-eyes-heat-pumps-as-iran-war-drives-energy-costs-up/a-77310083?maca=en-rss-en-bus-2091-rdf",
+      "urlToImage": "",
+      "impact_level": "CRITICAL",
+      "_api": "RSS",
+      "_score": 2.0,
+      "_feed_group": "geopolitics",
+      "category": "Supplier: BASF"
+    },
+    {
+      "title": "Germans at Russia's SPIEF: Who's really there?",
+      "description": "Russian officials and media claim German businesses are comming back to the St. Petersburg Economic Forum despite the war in Ukraine. But who is actually attending Russia's flagship event this year?",
+      "source": "Deutsche Welle: DW.com - Business",
+      "publishedAt": "2026-06-05T09:22:39.259485",
+      "url": "https://www.dw.com/en/germans-at-russia-s-spief-who-s-really-there/a-77416709?maca=en-rss-en-bus-2091-rdf",
+      "urlToImage": "",
+      "impact_level": "CRITICAL",
+      "_api": "RSS",
+      "_score": 1.0,
+      "_feed_group": "geopolitics",
+      "category": "Supplier: BASF"
+    },
+    {
+      "title": "Japan approves $19bn extra budget to curb fuel costs amid Iran tensions",
+      "description": "",
+      "source": "Nikkei Asia",
+      "publishedAt": "2026-06-05T10:05:09.467852",
+      "url": "https://asia.nikkei.com/economy/japan-approves-19bn-extra-budget-to-curb-fuel-costs-amid-iran-tensions",
+      "urlToImage": "",
+      "impact_level": "MEDIUM",
+      "_api": "RSS",
+      "_score": 1.0,
+      "_feed_group": "geopolitics",
+      "category": "Supplier: Nippon Steel"
+    },
+    {
+      "title": "Honda reports first loss since 1957 as it waters down EV strategy, but shares rise on 2026 forecasts",
+      "description": "The Japanese carmaker pursued an aggressive switch towards electric vehicles that it's now trying to walk back. Despite posting its first loss since 1957, its share price spiked on more buoyant predictions for 2026.",
+      "source": "Deutsche Welle: DW.com - Business",
+      "publishedAt": "2026-06-05T10:05:09.383343",
+      "url": "https://www.dw.com/en/honda-reports-first-loss-since-1957-as-it-waters-down-ev-strategy-but-shares-rise-on-2026-forecasts/a-77158590?maca=en-rss-en-bus-2091-rdf",
+      "urlToImage": "",
+      "impact_level": "LOW",
+      "_api": "RSS",
+      "_score": 2.0,
+      "_feed_group": "geopolitics",
+      "category": "Supplier: Nippon Steel"
+    },
+    {
+      "title": "Germany's crisis-hit chemical industry seeks revival",
+      "description": "Hit by high energy costs and regulation, Germany's chemical companies are scaling back production at home while expanding abroad. Can the trend be reversed?",
+      "source": "Deutsche Welle: DW.com - Business",
+      "publishedAt": "2026-06-05T09:22:39.260485",
+      "url": "https://www.dw.com/en/germany-s-crisis-hit-chemical-industry-seeks-revival/a-77166282?maca=en-rss-en-bus-2091-rdf",
+      "urlToImage": "",
+      "impact_level": "LOW",
+      "_api": "RSS",
+      "_score": 2.0,
+      "_feed_group": "geopolitics",
+      "category": "Supplier: BASF"
+    }
+  ]
+}

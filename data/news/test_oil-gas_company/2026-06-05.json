@@ -1,0 +1,110 @@
+{
+  "client_name": "test oil-gas company",
+  "client_slug": "test_oil-gas_company",
+  "profile": {
+    "tier1_suppliers": [
+      {
+        "name": "Saudi Aramco",
+        "material": "crude oil",
+        "location": "Saudi Arabia"
+      },
+      {
+        "name": "Qatar Energy",
+        "material": "LNG",
+        "location": "Qatar"
+      },
+      {
+        "name": "ADNOC",
+        "material": "petrochemicals",
+        "location": "UAE"
+      }
+    ],
+    "raw_materials": [
+      {
+        "commodity": "crude oil",
+        "region": "Middle East"
+      },
+      {
+        "commodity": "LNG",
+        "region": "Qatar"
+      },
+      {
+        "commodity": "petrochemicals",
+        "region": "UAE"
+      }
+    ],
+    "logistics_nodes": [
+      {
+        "port": "Jebel Ali Port",
+        "carrier": "Maersk",
+        "route": "Gulf-Europe"
+      },
+      {
+        "port": "Strait of Hormuz",
+        "carrier": "MSC",
+        "route": "Gulf-Asia"
+      }
+    ],
+    "own_facilities": [
+      {
+        "name": "Refinery Unit",
+        "location": "India"
+      },
+      {
+        "name": "Storage Terminal ",
+        "location": "Singapore"
+      }
+    ]
+  },
+  "created_at": "2026-06-05T09:12:05.374375",
+  "runs": [
+    {
+      "timestamp": "2026-06-05T09:12:05.374375",
+      "overall_risk": "MEDIUM",
+      "articles_added": 1,
+      "breakdown": {
+        "Supplier: Saudi Aramco": 0,
+        "Supplier: Qatar Energy": 0,
+        "Supplier: ADNOC": 0,
+        "Material: crude oil": 0,
+        "Material: LNG": 0,
+        "Material: petrochemicals": 0,
+        "Logistics: Jebel Ali Port": 1,
+        "Logistics: Strait of Hormuz": 0,
+        "Facility: Refinery Unit": 0,
+        "Facility: Storage Terminal": 0,
+        "Global Baseline": 0
+      }
+    }
+  ],
+  "stats": {
+    "total_articles": 1,
+    "critical_alerts": 0,
+    "high_alerts": 1,
+    "medium_alerts": 0,
+    "low_alerts": 0,
+    "suppliers_count": 3,
+    "materials_count": 3,
+    "logistics_nodes_count": 2,
+    "facilities_count": 2,
+    "entities_scanned": 1,
+    "entities_skipped": 0,
+    "served_from": "cache",
+    "db_article_count": 9
+  },
+  "articles": [
+    {
+      "title": "Container spot rates explode as peak season arrives early",
+      "description": "<p>Container shipping spot rates are surging at a pace not seen for years as an early peak season combines with Red Sea disruptions, front-loaded cargo demand and aggressive carrier pricing power. The Shanghai Containerized Freight Index (SCFI) today jumped 155 points to 2,726.48, its highest level in the last couple of years, marking the fifth &#8",
+      "source": "Splash247",
+      "publishedAt": "2026-06-05T08:00:36",
+      "url": "https://splash247.com/container-spot-rates-explode-as-peak-season-arrives-early/",
+      "urlToImage": "",
+      "impact_level": "HIGH",
+      "_api": "RSS",
+      "_score": 4.0,
+      "_feed_group": "logistics",
+      "category": "Global Baseline"
+    }
+  ]
+}

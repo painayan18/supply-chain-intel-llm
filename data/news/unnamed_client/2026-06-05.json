@@ -1,0 +1,263 @@
+{
+  "client_name": "Unnamed Client",
+  "client_slug": "unnamed_client",
+  "profile": {
+    "tier1_suppliers": [
+      {
+        "name": "BASF",
+        "material": "chemicals",
+        "location": "Germany"
+      }
+    ],
+    "raw_materials": [
+      {
+        "commodity": "lithium",
+        "region": "Chile"
+      }
+    ],
+    "logistics_nodes": [],
+    "own_facilities": []
+  },
+  "created_at": "2026-06-05T09:22:56.764593",
+  "runs": [
+    {
+      "timestamp": "2026-06-05T08:41:06.056787",
+      "overall_risk": "CRITICAL",
+      "articles_added": 9,
+      "breakdown": {
+        "Global Baseline": 9
+      }
+    },
+    {
+      "timestamp": "2026-06-05T09:05:45.692897",
+      "overall_risk": "MEDIUM",
+      "articles_added": 1,
+      "breakdown": {
+        "Supplier: TSMC": 0,
+        "Supplier: Foxconn": 0,
+        "Material: rare earth materials": 0,
+        "Logistics: Shanghai Port": 1,
+        "Global Baseline": 0
+      }
+    },
+    {
+      "timestamp": "2026-06-05T09:22:26.668826",
+      "overall_risk": "MEDIUM",
+      "articles_added": 1,
+      "breakdown": {
+        "Supplier: BASF": 0,
+        "Material: lithium": 0,
+        "Global Baseline": 1
+      }
+    },
+    {
+      "timestamp": "2026-06-05T09:22:56.764593",
+      "overall_risk": "CRITICAL",
+      "articles_added": 14,
+      "breakdown": {
+        "Supplier: BASF": 3,
+        "Material: lithium": 1,
+        "Global Baseline": 10
+      }
+    }
+  ],
+  "stats": {
+    "total_articles": 14,
+    "critical_alerts": 4,
+    "high_alerts": 3,
+    "medium_alerts": 3,
+    "low_alerts": 4,
+    "suppliers_count": 1,
+    "materials_count": 1,
+    "logistics_nodes_count": 0,
+    "facilities_count": 0,
+    "entities_scanned": 14,
+    "entities_skipped": 0,
+    "served_from": "live",
+    "db_article_count": 14
+  },
+  "articles": [
+    {
+      "title": "Germany eyes heat pumps as Iran war drives energy costs up",
+      "description": "The war in the Middle East is threatening fossil fuel supplies and causing energy prices to rise in Germany. Could that drive a surge in demand for heat pumps?",
+      "source": "Deutsche Welle: DW.com - Business",
+      "publishedAt": "2026-06-05T09:22:39.259485",
+      "url": "https://www.dw.com/en/germany-eyes-heat-pumps-as-iran-war-drives-energy-costs-up/a-77310083?maca=en-rss-en-bus-2091-rdf",
+      "urlToImage": "",
+      "impact_level": "CRITICAL",
+      "_api": "RSS",
+      "_score": 2,
+      "_feed_group": "geopolitics",
+      "category": "Supplier: BASF"
+    },
+    {
+      "title": "Germans at Russia's SPIEF: Who's really there?",
+      "description": "Russian officials and media claim German businesses are comming back to the St. Petersburg Economic Forum despite the war in Ukraine. But who is actually attending Russia's flagship event this year?",
+      "source": "Deutsche Welle: DW.com - Business",
+      "publishedAt": "2026-06-05T09:22:39.259485",
+      "url": "https://www.dw.com/en/germans-at-russia-s-spief-who-s-really-there/a-77416709?maca=en-rss-en-bus-2091-rdf",
+      "urlToImage": "",
+      "impact_level": "CRITICAL",
+      "_api": "RSS",
+      "_score": 1,
+      "_feed_group": "geopolitics",
+      "category": "Supplier: BASF"
+    },
+    {
+      "title": "Tata Steel shares fall 3% after fire breaks out at UK’s Port Talbot plant",
+      "description": "The shares of metals major Tata Steel dropped nearly 3% on Friday after a fire broke out at the company’s plant at Port Talbot in UK late on Wednesday, forcing the company to temporarily halt operations at part of the site.Large plumes of smoke were visible from the site and could be seen across the surrounding area, BBC reported, adding that emerg",
+      "source": "Economic Times",
+      "publishedAt": "2026-06-05T08:16:34",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-steel-shares-fall-3-after-fire-breaks-out-at-uks-port-talbot-plant/articleshow/131526036.cms",
+      "urlToImage": "",
+      "impact_level": "CRITICAL",
+      "_api": "RSS",
+      "_score": 3,
+      "_feed_group": "geopolitics",
+      "category": "Global Baseline"
+    },
+    {
+      "title": "Trump urged Xi to help end Ukraine war; China’s tech sanctions list: SCMP’s 7 highlights",
+      "description": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribing.\n1. Trump ‘personally called for China’s help’ to end Ukraine war in summit with Xi\nUS P",
+      "source": "World - South China Morning Post",
+      "publishedAt": "2026-06-05T04:34:05",
+      "url": "https://www.scmp.com/news/china/article/3356025/trump-urged-xi-help-end-ukraine-war-chinas-tech-sanctions-list-scmps-7-highlights?utm_source=rss_feed",
+      "urlToImage": "",
+      "impact_level": "CRITICAL",
+      "_api": "RSS",
+      "_score": 3,
+      "_feed_group": "geopolitics",
+      "category": "Global Baseline"
+    },
+    {
+      "title": "Container spot rates explode as peak season arrives early",
+      "description": "<p>Container shipping spot rates are surging at a pace not seen for years as an early peak season combines with Red Sea disruptions, front-loaded cargo demand and aggressive carrier pricing power. The Shanghai Containerized Freight Index (SCFI) today jumped 155 points to 2,726.48, its highest level in the last couple of years, marking the fifth &#8",
+      "source": "Splash247",
+      "publishedAt": "2026-06-05T08:00:36",
+      "url": "https://splash247.com/container-spot-rates-explode-as-peak-season-arrives-early/",
+      "urlToImage": "",
+      "impact_level": "HIGH",
+      "_api": "RSS",
+      "_score": 4,
+      "_feed_group": "logistics",
+      "category": "Global Baseline"
+    },
+    {
+      "title": "US rejects EU objections to proposed forced labour tariffs on imports",
+      "description": "<p>US trade representative (USTR) Jamieson Greer has pushed back on EU criticism that proposed tariffs of 10% on the bloc – over alleged failures to stamp out the use of forced labour in supply chains – conflict with an agreement struck between them last year.<br />\nAs reported by The Loadstar, the EU and 59 countries are facing a new, additional t",
+      "source": "The Loadstar",
+      "publishedAt": "2026-06-04T15:44:34",
+      "url": "https://theloadstar.com/us-rejects-eu-objections-to-proposed-forced-labour-tariffs-on-imports/",
+      "urlToImage": "",
+      "impact_level": "HIGH",
+      "_api": "RSS",
+      "_score": 4,
+      "_feed_group": "logistics",
+      "category": "Global Baseline"
+    },
+    {
+      "title": "US proposes forced-labor tariffs on 60 economies, with Brazil and China facing 12.5%",
+      "description": "<p>\n\t   \t      <img alt=\"The initiative seeks to replace the tariffs the Supreme Court struck down in February, when it found that President Donald Trump had exceeded his authority by using an economic emergency law\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/110358/100x80/trump.jpg\" style=\"float: left; margin: 0 12px 6px 0; bor",
+      "source": "MercoPress",
+      "publishedAt": "2026-06-04T10:40:00",
+      "url": "https://en.mercopress.com/2026/06/04/us-proposes-forced-labor-tariffs-on-60-economies-with-brazil-and-china-facing-12.5?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "urlToImage": "",
+      "impact_level": "HIGH",
+      "_api": "RSS",
+      "_score": 3,
+      "_feed_group": "geopolitics",
+      "category": "Global Baseline"
+    },
+    {
+      "title": "Airport community systems: can they put all the pieces together?",
+      "description": "<p>Ground handlers have warned that airport community systems risk adding complexity, rather than removing it. <br />\nAirport community systems can play a critical role in improving efficiency across the air cargo supply chain, but only if they are designed to remove bureaucracy rather than simply digitise it, delegates at TIACA&#8217;s Executive S",
+      "source": "The Loadstar",
+      "publishedAt": "2026-06-04T11:31:27",
+      "url": "https://theloadstar.com/airport-community-systems-can-they-put-all-the-pieces-together/",
+      "urlToImage": "",
+      "impact_level": "MEDIUM",
+      "_api": "RSS",
+      "_score": 3,
+      "_feed_group": "logistics",
+      "category": "Global Baseline"
+    },
+    {
+      "title": "Cornish Tin & Lithium find field extension, make new discovery at Tregonning",
+      "description": "Drilling confirmed that a newly identified lithium-bearing rock formation continues far beyond the area where it was first discovered.",
+      "source": "MINING.COM",
+      "publishedAt": "2026-06-03T21:44:35",
+      "url": "https://www.mining.com/cornish-tin-lithium-find-field-extension-make-new-discovery-at-tregonning/",
+      "urlToImage": "",
+      "impact_level": "MEDIUM",
+      "_api": "RSS",
+      "_score": 1,
+      "_feed_group": "commodities",
+      "category": "Material: lithium"
+    },
+    {
+      "title": "Transportation pricing index logs record growth rate in May",
+      "description": "<p>Transportation prices surged throughout May, according to a monthly poll of supply chain executives, as available capacity remained on the decline.</p>\n<p>The post <a href=\"https://www.freightwaves.com/news/transportation-pricing-index-logs-record-growth-rate-in-may\">Transportation pricing index logs record growth rate in May</a> appeared first ",
+      "source": "news - FreightWaves",
+      "publishedAt": "2026-06-02T13:54:04",
+      "url": "https://www.freightwaves.com/news/transportation-pricing-index-logs-record-growth-rate-in-may",
+      "urlToImage": "",
+      "impact_level": "MEDIUM",
+      "_api": "RSS",
+      "_score": 4,
+      "_feed_group": "logistics",
+      "category": "Global Baseline"
+    },
+    {
+      "title": "Germany's crisis-hit chemical industry seeks revival",
+      "description": "Hit by high energy costs and regulation, Germany's chemical companies are scaling back production at home while expanding abroad. Can the trend be reversed?",
+      "source": "Deutsche Welle: DW.com - Business",
+      "publishedAt": "2026-06-05T09:22:39.260485",
+      "url": "https://www.dw.com/en/germany-s-crisis-hit-chemical-industry-seeks-revival/a-77166282?maca=en-rss-en-bus-2091-rdf",
+      "urlToImage": "",
+      "impact_level": "LOW",
+      "_api": "RSS",
+      "_score": 2,
+      "_feed_group": "geopolitics",
+      "category": "Supplier: BASF"
+    },
+    {
+      "title": "India’s nutraceutical boom is straining supply chains, warn Dabur and Himalaya executives",
+      "description": "The wellness boom is straining supply chains, inventory management and distribution systems nationwide",
+      "source": "Economy News, Latest Economic News Today | The HinduBusinessLine",
+      "publishedAt": "2026-06-05T04:37:13",
+      "url": "https://www.thehindubusinessline.com/economy/indias-nutraceutical-boom-is-straining-supply-chains-warn-dabur-and-himalaya-executives/article71062576.ece",
+      "urlToImage": "",
+      "impact_level": "LOW",
+      "_api": "RSS",
+      "_score": 3,
+      "_feed_group": "commodities",
+      "category": "Global Baseline"
+    },
+    {
+      "title": "Nominate Your Company for the 2026 AI Excellence in Supply Chain Award",
+      "description": "<p>Artificial intelligence has moved from the edges of the supply chain to its center. What began as experimental pilots and proof-of-concept projects has become the operating reality for a growing share of the logistics industry, with AI, machine learning, and large language models now driving the demand forecasting, real-time visibility, document",
+      "source": "news - FreightWaves",
+      "publishedAt": "2026-06-04T23:45:39",
+      "url": "https://www.freightwaves.com/news/nominate-your-company-for-the-2026-ai-excellence-in-supply-chain-award",
+      "urlToImage": "",
+      "impact_level": "LOW",
+      "_api": "RSS",
+      "_score": 4,
+      "_feed_group": "logistics",
+      "category": "Global Baseline"
+    },
+    {
+      "title": "Disconnect between Chinese iron ore imports and steel production widens",
+      "description": "Chinese iron ore imports continue to grow even as domestic steel output weakens, driving port inventories toward record highs. Until Simandou&#8217;s accelerating ramp-up is offset by cuts elsewhere in the supply chain, the inventory overhang is set to deepen, complicating the demand outlook for traditional exporters. Global iron ore flows reached ",
+      "source": "Hellenic Shipping News Worldwide",
+      "publishedAt": "2026-06-04T21:00:57",
+      "url": "https://www.hellenicshippingnews.com/disconnect-between-chinese-iron-ore-imports-and-steel-production-widens/",
+      "urlToImage": "",
+      "impact_level": "LOW",
+      "_api": "RSS",
+      "_score": 3,
+      "_feed_group": "logistics",
+      "category": "Global Baseline"
+    }
+  ]
+}

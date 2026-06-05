@@ -1,0 +1,6 @@
+flask>=3.0.0
+flask-cors>=4.0.0
+feedparser>=6.0.11
+apscheduler>=3.10
+requests>=2.31
+python-dotenv>=1.0

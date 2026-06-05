@@ -1,0 +1,77 @@
+Collecting flask
+  Using cached flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+Collecting flask-cors
+  Using cached flask_cors-6.0.2-py3-none-any.whl.metadata (5.3 kB)
+Collecting feedparser
+  Using cached feedparser-6.0.12-py3-none-any.whl.metadata (2.7 kB)
+Collecting apscheduler
+  Downloading apscheduler-3.11.2-py3-none-any.whl.metadata (6.4 kB)
+Collecting requests
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting python-dotenv
+  Using cached python_dotenv-1.2.2-py3-none-any.whl.metadata (27 kB)
+Collecting blinker>=1.9.0 (from flask)
+  Using cached blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Collecting click>=8.1.3 (from flask)
+  Using cached click-8.4.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting itsdangerous>=2.2.0 (from flask)
+  Using cached itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Collecting jinja2>=3.1.2 (from flask)
+  Using cached jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting markupsafe>=2.1.1 (from flask)
+  Downloading markupsafe-3.0.3-cp314-cp314-win_amd64.whl.metadata (2.8 kB)
+Collecting werkzeug>=3.1.0 (from flask)
+  Using cached werkzeug-3.1.8-py3-none-any.whl.metadata (4.0 kB)
+Collecting sgmllib3k (from feedparser)
+  Using cached sgmllib3k-1.0.0.tar.gz (5.8 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting tzlocal>=3.0 (from apscheduler)
+  Using cached tzlocal-5.3.1-py3-none-any.whl.metadata (7.6 kB)
+Collecting charset_normalizer<4,>=2 (from requests)
+  Downloading charset_normalizer-3.4.7-cp314-cp314-win_amd64.whl.metadata (41 kB)
+Collecting idna<4,>=2.5 (from requests)
+  Downloading idna-3.18-py3-none-any.whl.metadata (6.1 kB)
+Collecting urllib3<3,>=1.26 (from requests)
+  Using cached urllib3-2.7.0-py3-none-any.whl.metadata (6.9 kB)
+Collecting certifi>=2023.5.7 (from requests)
+  Using cached certifi-2026.5.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting colorama (from click>=8.1.3->flask)
+  Using cached colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting tzdata (from tzlocal>=3.0->apscheduler)
+  Using cached tzdata-2026.2-py2.py3-none-any.whl.metadata (1.4 kB)
+Using cached flask-3.1.3-py3-none-any.whl (103 kB)
+Using cached flask_cors-6.0.2-py3-none-any.whl (13 kB)
+Using cached feedparser-6.0.12-py3-none-any.whl (81 kB)
+Downloading apscheduler-3.11.2-py3-none-any.whl (64 kB)
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading charset_normalizer-3.4.7-cp314-cp314-win_amd64.whl (159 kB)
+Downloading idna-3.18-py3-none-any.whl (65 kB)
+Using cached urllib3-2.7.0-py3-none-any.whl (131 kB)
+Using cached python_dotenv-1.2.2-py3-none-any.whl (22 kB)
+Using cached blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Using cached certifi-2026.5.20-py3-none-any.whl (134 kB)
+Using cached click-8.4.1-py3-none-any.whl (116 kB)
+Using cached itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Using cached jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.3-cp314-cp314-win_amd64.whl (15 kB)
+Using cached tzlocal-5.3.1-py3-none-any.whl (18 kB)
+Using cached werkzeug-3.1.8-py3-none-any.whl (226 kB)
+Using cached colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Using cached tzdata-2026.2-py2.py3-none-any.whl (349 kB)
+Building wheels for collected packages: sgmllib3k
+  Building wheel for sgmllib3k (pyproject.toml): started
+  Building wheel for sgmllib3k (pyproject.toml): finished with status 'done'
+  Created wheel for sgmllib3k: filename=sgmllib3k-1.0.0-py3-none-any.whl size=6116 sha256=e99e46fcdc413a6bebf12e7d525161be0e7710479d7f62e45f7614d90a27ed37
+  Stored in directory: c:\users\nayan\appdata\local\pip\cache\wheels\e3\43\83\0f6e317d0698ac38ee6a5b6e214019c167057916a11bad91ab
+Successfully built sgmllib3k
+Installing collected packages: sgmllib3k, urllib3, tzdata, python-dotenv, markupsafe, itsdangerous, idna, feedparser, colorama, charset_normalizer, certifi, blinker, werkzeug, tzlocal, requests, jinja2, click, flask, apscheduler, flask-cors
+
+Successfully installed apscheduler-3.11.2 blinker-1.9.0 certifi-2026.5.20 charset_normalizer-3.4.7 click-8.4.1 colorama-0.4.6 feedparser-6.0.12 flask-3.1.3 flask-cors-6.0.2 idna-3.18 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.3 python-dotenv-1.2.2 requests-2.34.2 sgmllib3k-1.0.0 tzdata-2026.2 tzlocal-5.3.1 urllib3-2.7.0 werkzeug-3.1.8
+
+[notice] A new release of pip is available: 25.3 -> 26.1.2
+[notice] To update, run: C:\Users\Nayan\AppData\Local\Programs\Python\Python314\python.exe -m pip install --upgrade pip

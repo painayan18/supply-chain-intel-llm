@@ -1,0 +1,294 @@
+{
+  "client_name": "Test Company A",
+  "client_slug": "test_company_a",
+  "profile": {
+    "tier1_suppliers": [
+      {
+        "name": "TSMC",
+        "material": "Semiconductors",
+        "location": "Taiwan"
+      },
+      {
+        "name": "Foxconn",
+        "material": "Electronics",
+        "location": "Zhengzhou"
+      }
+    ],
+    "raw_materials": [
+      {
+        "commodity": "Rare Earth Materials",
+        "region": "China"
+      }
+    ],
+    "logistics_nodes": [
+      {
+        "port": "Shanghai",
+        "carrier": "Maerk",
+        "route": "Asia-Europe"
+      }
+    ],
+    "own_facilities": [
+      {
+        "name": "Assembly Plant",
+        "location": "Germany"
+      }
+    ]
+  },
+  "created_at": "2026-06-04T11:09:22.276714",
+  "runs": [
+    {
+      "timestamp": "2026-06-04T10:02:28.415567",
+      "overall_risk": "CRITICAL",
+      "articles_added": 15,
+      "breakdown": {
+        "Supplier: Saudi Aramco": 6,
+        "Supplier: Qatar Energy": 9,
+        "Supplier: ADNOC": 1,
+        "Material: Crude Oil": 7,
+        "Material: LNG": 0,
+        "Material: Petrochemicals": 0,
+        "Logistics: Strait of Hormuz": 6,
+        "Logistics: Jebel Ali Port": 8,
+        "Facility: Refinery Unit": 2,
+        "Facility: Storage Terminal": 0,
+        "Global Baseline": 2
+      }
+    },
+    {
+      "timestamp": "2026-06-04T10:10:05.108155",
+      "overall_risk": "CRITICAL",
+      "articles_added": 15,
+      "breakdown": {
+        "Supplier: TSMC": 1,
+        "Supplier: Foxconn": 0,
+        "Material: Rare Earth Materials": 5,
+        "Logistics: Shanghai": 8,
+        "Facility: Assembly Plant": 1,
+        "Global Baseline": 3
+      }
+    },
+    {
+      "timestamp": "2026-06-04T11:09:22.276714",
+      "overall_risk": "CRITICAL",
+      "articles_added": 15,
+      "breakdown": {
+        "Supplier: TSMC": 1,
+        "Supplier: Foxconn": 0,
+        "Material: Rare Earth Materials": 5,
+        "Logistics: Shanghai": 7,
+        "Facility: Assembly Plant": 1,
+        "Global Baseline": 3
+      }
+    }
+  ],
+  "stats": {
+    "total_articles": 15,
+    "critical_alerts": 3,
+    "high_alerts": 4,
+    "medium_alerts": 6,
+    "low_alerts": 2,
+    "suppliers_count": 2,
+    "materials_count": 1,
+    "logistics_nodes_count": 1,
+    "facilities_count": 1,
+    "entities_scanned": 6,
+    "entities_skipped": 0
+  },
+  "articles": [
+    {
+      "title": "Japan Officials Met Metals, LNG Firms in Unusual Moscow Talks",
+      "description": "Japanese officials who visited Moscow last week met commodity exporters along with Russian government representatives in a rare high-level commercial contact between their countries since President Vladimir Putin ordered the 2022 full scale invasion of Ukraine.",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-06-04T08:00:53",
+      "url": "https://www.bloomberg.com/news/articles/2026-06-04/japan-officials-met-metals-lng-firms-in-unusual-moscow-talks",
+      "urlToImage": "",
+      "impact_level": "CRITICAL",
+      "_api": "RSS",
+      "_score": 1,
+      "_feed_group": "geopolitics",
+      "category": "Material: Rare Earth Materials"
+    },
+    {
+      "title": "Won Falls to Lowest Since 2009 Even as Korea Pledges Action",
+      "description": "The South Korean won fell to the lowest since 2009 even as the government pledged to curb excessive volatility, underscoring the pressure some Asian currencies face as the Iran war drags on.",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-06-04T00:58:27",
+      "url": "https://www.bloomberg.com/news/articles/2026-06-04/krw-usd-south-korea-vows-action-in-case-of-excessive-move-as-won-weakens",
+      "urlToImage": "",
+      "impact_level": "CRITICAL",
+      "_api": "RSS",
+      "_score": 1,
+      "_feed_group": "geopolitics",
+      "category": "Logistics: Shanghai"
+    },
+    {
+      "title": "The new king of The Ring of Fire? Robert Cudney’s big bet",
+      "description": "With nearly half the camp under its control, Juno is advancing gold and critical mineral discoveries at scale.",
+      "source": "MINING.COM",
+      "publishedAt": "2026-06-01T14:46:28",
+      "url": "https://www.mining.com/the-new-king-of-the-ring-of-fire-robert-cudneys-big-bet/",
+      "urlToImage": "",
+      "impact_level": "CRITICAL",
+      "_api": "RSS",
+      "_score": 2,
+      "_feed_group": "commodities",
+      "category": "Material: Rare Earth Materials"
+    },
+    {
+      "title": "Rising aircargo rates take a bite out of Bangladesh’s perishable exports",
+      "description": "<p>Vegetables and seasonal fruit exports from Bangladesh are a facing severe downturn, after a near doubling in costs over the past five months as surging airfreight rates make themselves felt.<br />\nAirfares out of Bangladesh to Europe and the Middle East have proved most deleterious for exporters, who have seen their competitiveness against broad",
+      "source": "The Loadstar",
+      "publishedAt": "2026-06-03T15:28:25",
+      "url": "https://theloadstar.com/rising-aircargo-rates-take-a-bite-out-of-bangladeshs-perishable-exports/",
+      "urlToImage": "",
+      "impact_level": "HIGH",
+      "_api": "RSS",
+      "_score": 1,
+      "_feed_group": "logistics",
+      "category": "Logistics: Shanghai"
+    },
+    {
+      "title": "US plans new tariffs for EU, UK and others for lack of action on forced labour",
+      "description": "<p>Australia, the EU, and the UK are not doing enough to end the use of forced labour in global supply chains, according to the US, which has announced plans to hit all three with President Trump’s favoured trade tool.<br />\nTogether with 57 other countries, they are facing a new, additional tariff rate of 10% to 12.5% on all goods for &#8220;eithe",
+      "source": "The Loadstar",
+      "publishedAt": "2026-06-03T12:14:09",
+      "url": "https://theloadstar.com/us-plans-new-tariffs-for-eu-uk-and-others-for-lack-of-action-on-forced-labour/",
+      "urlToImage": "",
+      "impact_level": "HIGH",
+      "_api": "RSS",
+      "_score": 3,
+      "_feed_group": "logistics",
+      "category": "Global Baseline"
+    },
+    {
+      "title": "Ecommerce sector ready to adapt to looming EU import reforms",
+      "description": "<p>Europe&#8217;s planned reforms for low-value ecommerce imports are unlikely to trigger the sharp disruption seen in the US after the removal of de minimis exemptions, delegates heard yesterday.<br />\nAt TIACA&#8217;s Executive Summit in Warsaw they heard that e-tailers had repeatedly demonstrated an ability to adapt rapidly to regulatory change.",
+      "source": "The Loadstar",
+      "publishedAt": "2026-06-03T11:00:16",
+      "url": "https://theloadstar.com/ecommerce-sector-ready-to-adapt-to-looming-eu-import-reforms/",
+      "urlToImage": "",
+      "impact_level": "HIGH",
+      "_api": "RSS",
+      "_score": 1,
+      "_feed_group": "logistics",
+      "category": "Logistics: Shanghai"
+    },
+    {
+      "title": "Green flood alert in Germany",
+      "description": "On 29/05/2026, a flood started in Germany, lasting until 02/06/2026 (last update). The flood caused 2 deaths and 30 displaced .",
+      "source": "GDACS RSS information",
+      "publishedAt": "2026-06-01T08:15:52",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1103919",
+      "urlToImage": "",
+      "impact_level": "HIGH",
+      "_api": "RSS",
+      "_score": 2,
+      "_feed_group": "climate",
+      "category": "Facility: Assembly Plant"
+    },
+    {
+      "title": "Indonesia’s Radical Export Plan Takes Effect as Questions Swirl",
+      "description": "Lingering uncertainty around Indonesia’s commodity export rules means traders are holding up some shipments just as radical changes come into effect, adding to strains on Southeast Asia’s largest economy.",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-06-04T10:23:57",
+      "url": "https://www.bloomberg.com/news/articles/2026-06-04/indonesia-s-radical-export-plan-takes-effect-as-questions-swirl",
+      "urlToImage": "",
+      "impact_level": "MEDIUM",
+      "_api": "RSS",
+      "_score": 1,
+      "_feed_group": "geopolitics",
+      "category": "Logistics: Shanghai"
+    },
+    {
+      "title": "Freight rate boomerang? ‘I absolutely despise the carriers and their behaviour’",
+      "description": "<p>The sudden turn in spot freight rates and contract rate-related costs on the transpacific and Asia-Europe trades over the past fortnight has caught almost every stakeholder by surprise.<br />\nYes, ocean carriers had been aggressively pushing for spot rate increases since the closure of Hormuz, but after a brief shock-induced spike in the first f",
+      "source": "The Loadstar",
+      "publishedAt": "2026-06-04T10:05:22",
+      "url": "https://theloadstar.com/freight-rate-boomerang-i-absolutely-despise-the-carriers-and-their-behaviour/",
+      "urlToImage": "",
+      "impact_level": "MEDIUM",
+      "_api": "RSS",
+      "_score": 3,
+      "_feed_group": "logistics",
+      "category": "Logistics: Shanghai"
+    },
+    {
+      "title": "Taiwan vehicle sales rise 4% in May",
+      "description": "Moderate rise following a sharp decline a year earlier.",
+      "source": "Just Auto",
+      "publishedAt": "2026-06-04T07:49:11",
+      "url": "https://www.just-auto.com/news/taiwan-vehicle-sales-rise-4-in-may/",
+      "urlToImage": "",
+      "impact_level": "MEDIUM",
+      "_api": "RSS",
+      "_score": 1,
+      "_feed_group": "manufacturing",
+      "category": "Supplier: TSMC"
+    },
+    {
+      "title": "Asia Steps Up Currency Defense as Korea, Indonesia Vow Action",
+      "description": "Asian authorities are ramping up their currency defense as high energy costs and bets that the Federal Reserve will raise interest rates pressure them.",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-06-04T05:23:27",
+      "url": "https://www.bloomberg.com/news/articles/2026-06-04/asia-steps-up-currency-defense-as-korea-indonesia-vow-action",
+      "urlToImage": "",
+      "impact_level": "MEDIUM",
+      "_api": "RSS",
+      "_score": 1,
+      "_feed_group": "geopolitics",
+      "category": "Logistics: Shanghai"
+    },
+    {
+      "title": "Cornish Tin & Lithium find field extension, make new discovery at Tregonning",
+      "description": "Drilling confirmed that a newly identified lithium-bearing rock formation continues far beyond the area where it was first discovered.",
+      "source": "MINING.COM",
+      "publishedAt": "2026-06-03T21:44:35",
+      "url": "https://www.mining.com/cornish-tin-lithium-find-field-extension-make-new-discovery-at-tregonning/",
+      "urlToImage": "",
+      "impact_level": "MEDIUM",
+      "_api": "RSS",
+      "_score": 1,
+      "_feed_group": "commodities",
+      "category": "Material: Rare Earth Materials"
+    },
+    {
+      "title": "Transportation pricing index logs record growth rate in May",
+      "description": "<p>Transportation prices surged throughout May, according to a monthly poll of supply chain executives, as available capacity remained on the decline.</p>\n<p>The post <a href=\"https://www.freightwaves.com/news/transportation-pricing-index-logs-record-growth-rate-in-may\">Transportation pricing index logs record growth rate in May</a> appeared first ",
+      "source": "news - FreightWaves",
+      "publishedAt": "2026-06-02T13:54:04",
+      "url": "https://www.freightwaves.com/news/transportation-pricing-index-logs-record-growth-rate-in-may",
+      "urlToImage": "",
+      "impact_level": "MEDIUM",
+      "_api": "RSS",
+      "_score": 4,
+      "_feed_group": "logistics",
+      "category": "Global Baseline"
+    },
+    {
+      "title": "Who is Mario Draghi, this year's Charlemagne Prize winner?",
+      "description": "The Charlemagne Prize honors those who advance European unity. This year's winner is Italy's Mario Draghi, a former European Central Bank chief and a key architect of European stability during a time of economic crisis.",
+      "source": "Deutsche Welle: DW.com - Business",
+      "publishedAt": "2026-06-04T11:08:41.391555",
+      "url": "https://www.dw.com/en/who-is-mario-draghi-this-year-s-charlemagne-prize-winner/a-77115925?maca=en-rss-en-bus-2091-rdf",
+      "urlToImage": "",
+      "impact_level": "LOW",
+      "_api": "RSS",
+      "_score": 1,
+      "_feed_group": "geopolitics",
+      "category": "Logistics: Shanghai"
+    },
+    {
+      "title": "Congo Eurobonds Defy Ebola as Investors Chase Rare Yield, AI Exposure",
+      "description": "The Democratic Republic of Congo’s Eurobonds have remained resilient even as it grapples with an Ebola outbreak, buoyed by high yields and the nation’s exposure to metals that underpin the global artificial intelligence boom.",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-06-04T08:53:43",
+      "url": "https://www.bloomberg.com/news/articles/2026-06-04/congo-eurobonds-defy-ebola-as-investors-chase-rare-yield-ai-exposure",
+      "urlToImage": "",
+      "impact_level": "LOW",
+      "_api": "RSS",
+      "_score": 1,
+      "_feed_group": "geopolitics",
+      "category": "Material: Rare Earth Materials"
+    }
+  ]
+}

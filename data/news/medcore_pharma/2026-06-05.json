@@ -1,0 +1,109 @@
+{
+  "client_name": "MedCore Pharma",
+  "client_slug": "medcore_pharma",
+  "profile": {
+    "tier1_suppliers": [
+      {
+        "name": "Sun Pharma",
+        "material": "active ingredients",
+        "location": "India"
+      },
+      {
+        "name": "Lonza",
+        "material": "biologics",
+        "location": "Switzerland"
+      }
+    ],
+    "raw_materials": [
+      {
+        "commodity": "active ingredient",
+        "region": "India"
+      }
+    ],
+    "logistics_nodes": [
+      {
+        "port": "Mumbai Port",
+        "carrier": "air freight",
+        "route": "South Asia"
+      }
+    ],
+    "own_facilities": [
+      {
+        "name": "Manufacturing",
+        "location": "Hyderabad India"
+      }
+    ]
+  },
+  "created_at": "2026-06-05T09:42:23.327570",
+  "runs": [
+    {
+      "timestamp": "2026-06-05T09:42:23.327570",
+      "overall_risk": "CRITICAL",
+      "articles_added": 3,
+      "breakdown": {
+        "Supplier: Sun Pharma": 0,
+        "Supplier: Lonza": 0,
+        "Material: active ingredient": 0,
+        "Logistics: Mumbai Port": 2,
+        "Facility: Manufacturing": 0,
+        "Global Baseline": 1
+      }
+    }
+  ],
+  "stats": {
+    "total_articles": 3,
+    "critical_alerts": 1,
+    "high_alerts": 1,
+    "medium_alerts": 0,
+    "low_alerts": 1,
+    "suppliers_count": 2,
+    "materials_count": 1,
+    "logistics_nodes_count": 1,
+    "facilities_count": 1,
+    "entities_scanned": 3,
+    "entities_skipped": 0,
+    "served_from": "cache",
+    "db_article_count": 14
+  },
+  "articles": [
+    {
+      "title": "Tata Steel shares fall 3% after fire breaks out at UK’s Port Talbot plant",
+      "description": "The shares of metals major Tata Steel dropped nearly 3% on Friday after a fire broke out at the company’s plant at Port Talbot in UK late on Wednesday, forcing the company to temporarily halt operations at part of the site.Large plumes of smoke were visible from the site and could be seen across the surrounding area, BBC reported, adding that emerg",
+      "source": "Economic Times",
+      "publishedAt": "2026-06-05T08:16:34",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-steel-shares-fall-3-after-fire-breaks-out-at-uks-port-talbot-plant/articleshow/131526036.cms",
+      "urlToImage": "",
+      "impact_level": "CRITICAL",
+      "_api": "RSS",
+      "_score": 3.0,
+      "_feed_group": "geopolitics",
+      "category": "Logistics: Mumbai Port"
+    },
+    {
+      "title": "Container spot rates explode as peak season arrives early",
+      "description": "<p>Container shipping spot rates are surging at a pace not seen for years as an early peak season combines with Red Sea disruptions, front-loaded cargo demand and aggressive carrier pricing power. The Shanghai Containerized Freight Index (SCFI) today jumped 155 points to 2,726.48, its highest level in the last couple of years, marking the fifth &#8",
+      "source": "Splash247",
+      "publishedAt": "2026-06-05T08:00:36",
+      "url": "https://splash247.com/container-spot-rates-explode-as-peak-season-arrives-early/",
+      "urlToImage": "",
+      "impact_level": "HIGH",
+      "_api": "RSS",
+      "_score": 4.0,
+      "_feed_group": "logistics",
+      "category": "Global Baseline"
+    },
+    {
+      "title": "Germany's crisis-hit chemical industry seeks revival",
+      "description": "Hit by high energy costs and regulation, Germany's chemical companies are scaling back production at home while expanding abroad. Can the trend be reversed?",
+      "source": "Deutsche Welle: DW.com - Business",
+      "publishedAt": "2026-06-05T09:22:39.260485",
+      "url": "https://www.dw.com/en/germany-s-crisis-hit-chemical-industry-seeks-revival/a-77166282?maca=en-rss-en-bus-2091-rdf",
+      "urlToImage": "",
+      "impact_level": "LOW",
+      "_api": "RSS",
+      "_score": 2.0,
+      "_feed_group": "geopolitics",
+      "category": "Global Baseline"
+    }
+  ]
+}

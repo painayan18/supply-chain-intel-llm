@@ -1,0 +1,209 @@
+{
+  "client_name": "Unnamed Client",
+  "client_slug": "unnamed_client",
+  "profile": {
+    "tier1_suppliers": [
+      {
+        "name": "Saudi Aramco",
+        "material": "Crude Oil",
+        "location": "Saudi Arabia"
+      },
+      {
+        "name": "Qatar Energy",
+        "material": "LNG",
+        "location": "Qatar"
+      },
+      {
+        "name": "ADNOC",
+        "material": "Petrochemicals",
+        "location": "UAE"
+      }
+    ],
+    "raw_materials": [
+      {
+        "commodity": "Crude Oil",
+        "region": "Middle East"
+      },
+      {
+        "commodity": "LNG",
+        "region": "Qatar"
+      },
+      {
+        "commodity": "Petrochemicals",
+        "region": "UAE"
+      }
+    ],
+    "logistics_nodes": [
+      {
+        "port": "Strait of Hormuz",
+        "carrier": "MSC",
+        "route": "Gulf-Asia"
+      },
+      {
+        "port": "Jebel Ali Port",
+        "carrier": "Maersk",
+        "route": "Gulf-Europe"
+      }
+    ],
+    "own_facilities": [
+      {
+        "name": "Refinery Unit",
+        "location": "India"
+      },
+      {
+        "name": "Storage Terminal",
+        "location": "Singapore"
+      }
+    ]
+  },
+  "created_at": "2026-06-04T09:24:43.693225",
+  "runs": [
+    {
+      "timestamp": "2026-06-04T05:24:40.086093",
+      "overall_risk": "CRITICAL",
+      "articles_added": 7,
+      "breakdown": {
+        "Supplier: TSMC": 3,
+        "Supplier: Foxconn": 0,
+        "Supplier: Samsung Semiconductor": 0,
+        "Material: Semiconductor": 0,
+        "Material: Rare Earth Metals": 1,
+        "Material: Silicon Wafers": 0,
+        "Logistics: Shanghai Port": 1,
+        "Logistics: Busan Port": 0,
+        "Facility: Bangalore Assembly Plant": 0,
+        "Facility: Munich Distribution Center": 0,
+        "Global Baseline": 2
+      }
+    },
+    {
+      "timestamp": "2026-06-04T09:07:51.354591",
+      "overall_risk": "LOW",
+      "articles_added": 1,
+      "breakdown": {
+        "Material: electronics": 0,
+        "Global Baseline": 1
+      }
+    },
+    {
+      "timestamp": "2026-06-04T09:12:01.180152",
+      "overall_risk": "CRITICAL",
+      "articles_added": 4,
+      "breakdown": {
+        "Logistics: strait of hormuz": 3,
+        "Global Baseline": 1
+      }
+    },
+    {
+      "timestamp": "2026-06-04T09:24:43.693225",
+      "overall_risk": "CRITICAL",
+      "articles_added": 6,
+      "breakdown": {
+        "Supplier: Saudi Aramco": 0,
+        "Supplier: Qatar Energy": 0,
+        "Supplier: ADNOC": 0,
+        "Material: Crude Oil": 2,
+        "Material: LNG": 0,
+        "Material: Petrochemicals": 0,
+        "Logistics: Strait of Hormuz": 3,
+        "Logistics: Jebel Ali Port": 0,
+        "Facility: Refinery Unit": 0,
+        "Facility: Storage Terminal": 0,
+        "Global Baseline": 1
+      }
+    }
+  ],
+  "stats": {
+    "total_articles": 6,
+    "critical_alerts": 3,
+    "high_alerts": 1,
+    "medium_alerts": 1,
+    "low_alerts": 1,
+    "suppliers_count": 3,
+    "materials_count": 3,
+    "logistics_nodes_count": 2,
+    "facilities_count": 2,
+    "entities_scanned": 11,
+    "entities_skipped": 0
+  },
+  "articles": [
+    {
+      "title": "Iran war: Oil shortages threaten global energy security",
+      "description": "Strategic petroleum reserves are declining rapidly as countries release emergency crude supplies to cushion the economic impact of the Middle East conflict.",
+      "source": "Deutsche Welle: DW.com - Business",
+      "publishedAt": "2026-06-04T09:22:59.242314",
+      "url": "https://www.dw.com/en/iran-war-oil-shortages-threaten-global-energy-security/a-77313462?maca=en-rss-en-bus-2091-rdf",
+      "urlToImage": "",
+      "impact_level": "CRITICAL",
+      "_api": "RSS",
+      "_score": 6,
+      "_feed_group": "geopolitics",
+      "category": "Material: Crude Oil"
+    },
+    {
+      "title": "Pakistan Rushes to Secure LNG as Summer Power Demand Surges",
+      "description": "Pakistan has issued a new tender for LNG, to the amount of 1 million tons, The Nation reported today, citing the seasonal increase in electricity demand as summer heat sets in. This is the fourth LNG tender for the spot market over the last two months as the country grapples with the fallout from the war in the Middle East. Not all of these tenders",
+      "source": "Oilprice.com",
+      "publishedAt": "2026-06-04T08:30:00",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Pakistan-Rushes-to-Secure-LNG-as-Summer-Power-Demand-Surges.html",
+      "urlToImage": "",
+      "impact_level": "CRITICAL",
+      "_api": "RSS",
+      "_score": 4,
+      "_feed_group": "commodities",
+      "category": "Material: Crude Oil"
+    },
+    {
+      "title": "Geopolitics boost freight rates but pose challenges to shipowners elsewhere",
+      "description": "Geopolitical conflicts have pushed up vessel earnings while creating obstacles for shipping companies in crewing and making mid- and long-term investments, several shipowners said. Freight rates in various sectors have risen as Iran seized control of the Strait of Hormuz since its war with Israel and the US began Feb. 28, limiting maritime traffic ",
+      "source": "Hellenic Shipping News Worldwide",
+      "publishedAt": "2026-06-03T21:00:59",
+      "url": "https://www.hellenicshippingnews.com/geopolitics-boost-freight-rates-but-pose-challenges-to-shipowners-elsewhere/",
+      "urlToImage": "",
+      "impact_level": "CRITICAL",
+      "_api": "RSS",
+      "_score": 4,
+      "_feed_group": "logistics",
+      "category": "Logistics: Strait of Hormuz"
+    },
+    {
+      "title": "Oil in spotlight as Venezuela’s Rodríguez visits India amid supply woes, shifting flows",
+      "description": "India&#8217;s growing appetite for Venezuelan crude will be in the spotlight during acting President Delcy Rodríguez&#8217;s visit to New Delhi this week, as the two countries look to expand energy ties amid a prolonged Middle East conflict and disruptions to flows through the Strait of Hormuz, which are reshaping the global oil flow map, governmen",
+      "source": "Hellenic Shipping News Worldwide",
+      "publishedAt": "2026-06-03T21:00:51",
+      "url": "https://www.hellenicshippingnews.com/oil-in-spotlight-as-venezuelas-rodriguez-visits-india-amid-supply-woes-shifting-flows/",
+      "urlToImage": "",
+      "impact_level": "HIGH",
+      "_api": "RSS",
+      "_score": 4,
+      "_feed_group": "logistics",
+      "category": "Material: Crude Oil"
+    },
+    {
+      "title": "Transportation pricing index logs record growth rate in May",
+      "description": "<p>Transportation prices surged throughout May, according to a monthly poll of supply chain executives, as available capacity remained on the decline.</p>\n<p>The post <a href=\"https://www.freightwaves.com/news/transportation-pricing-index-logs-record-growth-rate-in-may\">Transportation pricing index logs record growth rate in May</a> appeared first ",
+      "source": "news - FreightWaves",
+      "publishedAt": "2026-06-02T13:54:04",
+      "url": "https://www.freightwaves.com/news/transportation-pricing-index-logs-record-growth-rate-in-may",
+      "urlToImage": "",
+      "impact_level": "MEDIUM",
+      "_api": "RSS",
+      "_score": 4,
+      "_feed_group": "logistics",
+      "category": "Global Baseline"
+    },
+    {
+      "title": "Iran war: Even a peace deal won't fix energy crunch",
+      "description": "The growing energy and supply chain crisis is unlikely to ease even if the US and Iran step back from the brink. Experts warn that reopening the Strait of Hormuz and repairing infrastructure could take months or years.",
+      "source": "Deutsche Welle: DW.com - Business",
+      "publishedAt": "2026-06-04T09:23:38.001907",
+      "url": "https://www.dw.com/en/iran-war-even-a-peace-deal-won-t-fix-energy-crunch/a-77322623?maca=en-rss-en-bus-2091-rdf",
+      "urlToImage": "",
+      "impact_level": "LOW",
+      "_api": "RSS",
+      "_score": 4,
+      "_feed_group": "geopolitics",
+      "category": "Logistics: Strait of Hormuz"
+    }
+  ]
+}
